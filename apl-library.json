@@ -1,0 +1,20 @@
+{
+  "name": "python_redis_cache",
+  "package": "python-redis-cache",
+  "version": "1.0.0",
+  "title": "مكتبة python_redis_cache — مكتبة redis_cache للغة APL للغة APL",
+  "description": "مكتبة redis_cache للغة APL. كلمات عربية للغة APL تلف حزمة redis_cache.",
+  "entry": "python_redis_cache_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-redis-cache"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_redis_cache"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_redis_cache"
+}
